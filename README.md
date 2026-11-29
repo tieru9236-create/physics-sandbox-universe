@@ -1,8 +1,8 @@
 # PhysixLab 2D - Interactive Physics Sandbox Game
 
-[![makefun:best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/entry.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![makefun:rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![makefun:rules](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/rules.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/tieru9236-create/physics-sandbox-universe/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/tieru9236-create/physics-sandbox-universe/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 **PhysixLab 2D** is an interactive, high-performance 2D physics sandbox game built with zero external runtime dependencies using a sub-stepped Verlet integration physics engine.
 
@@ -28,6 +28,8 @@
 node serve.ts
 # Open http://localhost:8080
 ```
+
+Built for the [make.fun best-physics-sandbox-game bounty](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300).
 
 ## License
 MIT License.
